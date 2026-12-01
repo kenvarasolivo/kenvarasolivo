@@ -4,7 +4,7 @@ Full-stack & AI software engineer building products that turn real-world problem
 
 > Building with code, shipping with purpose, and learning fast.
 
-[Portfolio](https://kenvarasolivo.github.io/Portfolio/) • [LinkedIn](https://linkedin.com/in/kenvara-solivo-lwie-89a835234) • [Email](mailto:kenvara.solivo@gmail.com)
+[Portfolio](https://kenvarasolivo.github.io/portfolio/) • [LinkedIn](https://linkedin.com/in/kenvara-solivo-lwie-89a835234) • [Email](mailto:kenvara.solivo@gmail.com)
 
 ---
 
